@@ -214,7 +214,7 @@ h1,h2,h3{font-family:var(--display); color:var(--ink); font-weight:700; letter-s
 .hero-tag b{display:block; font-size:13px;} .hero-tag span{font-size:11px; color:var(--ink-soft);}
 
 @media(min-width:880px){
-  .hero{padding:70px 0 60px;}o
+  .hero{padding:70px 0 60px;}
   .hero-grid{grid-template-columns:1.05fr .95fr; gap:50px;}
 }
 
@@ -1320,7 +1320,7 @@ button, a{ -webkit-tap-highlight-color:transparent; }
   background:var(--cream); border:1px solid var(--line);
   border-radius:100px; padding:3px 5px; width:fit-content;
 }
-/* all 4 controls (-, +, Add to Cart, Buy Now) share one consistent height
+/* all 4 controls (-, +, Add to Cart, Order Now) share one consistent height
    so the row always looks even, no matter how long the button label is */
 .cart-qty-btn{ width:34px; height:34px; border-radius:50%; background:var(--cream-2); font-weight:800; display:flex; align-items:center; justify-content:center; font-size:14px; flex:none; box-sizing:border-box; }
 .cart-qty-val{ min-width:16px; text-align:center; font-weight:800; font-size:12px; }
@@ -1531,6 +1531,22 @@ img,iframe{max-width:100%;}
 .img-missing{background:linear-gradient(135deg,var(--cream-2),#ead1ad);}
 .story-panel{background-color:var(--crust);}
 
+
+/* professional price tag */
+.price-tag{display:flex;align-items:center;gap:8px;width:fit-content;max-width:100%;margin:0 0 7px;padding:5px 11px 5px 9px;background:linear-gradient(135deg,#fff4d9,#ffe3ab);border:1px solid rgba(229,160,56,.55);border-left:4px solid var(--brick);border-radius:9px;box-shadow:0 2px 6px rgba(193,66,31,.1);}
+.price-tag .price-label{font-family:var(--body,inherit);font-size:8.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);}
+.price-tag .price-amount{font-family:var(--display);font-size:17px;font-weight:800;line-height:1;color:var(--brick);letter-spacing:.01em;}
+.price-tag .price-amount.is-text{font-size:11.5px;font-weight:700;line-height:1.2;}
+@media(min-width:760px){.price-tag{padding:7px 14px 7px 11px;}.price-tag .price-amount{font-size:21px;}.price-tag .price-label{font-size:10px;}.price-tag .price-amount.is-text{font-size:14px;}}
+.order-product .price-tag{margin:6px 0 0;}
+.order-product .price-tag span{display:inline;margin:0;}
+.order-product .price-tag .price-label{font-size:9px;color:var(--ink-soft);}
+.order-product .price-tag .price-amount{font-size:18px;color:var(--brick);}
+.order-product .price-tag .price-amount.is-text{font-size:12px;}
+.order-btn{letter-spacing:.04em;}
+.order-note{font-size:11.5px;line-height:1.45;color:var(--ink-soft);background:var(--cream);border-radius:10px;padding:8px 11px;margin:2px 0 10px;}
+.order-note[hidden],.order-alt[hidden]{display:none;}
+.order-alt{display:block;width:100%;margin-top:10px;background:none;border:0;font:inherit;font-size:12px;font-weight:700;color:var(--brick);text-decoration:underline;cursor:pointer;padding:4px;}
 </style>
 </head>
 <body>
@@ -1539,7 +1555,7 @@ img,iframe{max-width:100%;}
 <header class="site-nav">
   <div class="wrap nav-row">
     <a href="#home" class="brand">
-      <span class="brand-badge"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e5a038'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle'%3E%F0%9F%8E%81%3C/text%3E%3C/svg%3E" alt="Siblings Gift Center logo"></span>
+      <span class="brand-badge"><img src="img/logo.jpg" alt="Siblings Gift Center logo" data-keep onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 fill=%27%23e5a038%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2734%27 text-anchor=%27middle%27%3E%F0%9F%8E%81%3C/text%3E%3C/svg%3E'"></span>
       <span class="brand-name">Siblings Gift Center<small>&amp; DECORATIONS</small></span>
     </a>
     <nav class="nav-links">
@@ -1550,7 +1566,7 @@ img,iframe{max-width:100%;}
     </nav>
 
     <!-- CALL BUTTON -->
-    <a class="nav-call" href="tel:+919368990925" aria-label="Call Siblings Gift Center">
+    <a class="nav-call" href="tel:+919286042790" aria-label="Call Siblings Gift Center">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
         <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
       </svg>
@@ -1558,7 +1574,7 @@ img,iframe{max-width:100%;}
     </a>
 
     <!-- WHATSAPP BUTTON -->
-    <a class="nav-whatsapp" href="https://wa.me/919368990925" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <a class="nav-whatsapp" href="https://wa.me/919286042790" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path d="M12.04 2C6.51 2 2 6.51 2 12.04c0 1.77.46 3.49 1.34 5L2 22l5.1-1.32a9.96 9.96 0 0 0 4.94 1.3h.01c5.53 0 10.03-4.51 10.03-10.04C22.08 6.51 17.57 2 12.04 2Zm0 18.3h-.01a8.28 8.28 0 0 1-4.22-1.16l-.3-.18-3.03.78.81-2.95-.19-.3a8.28 8.28 0 1 1 6.94 3.81Zm4.55-6.21c-.25-.13-1.47-.73-1.7-.81-.23-.08-.4-.13-.57.13-.17.25-.65.81-.8.98-.15.17-.3.19-.55.06-.25-.13-1.04-.38-1.98-1.22-.73-.65-1.22-1.46-1.36-1.71-.14-.25-.01-.38.11-.51.11-.11.25-.3.38-.45.13-.15.17-.25.25-.42.08-.17.04-.32-.02-.45-.06-.13-.57-1.37-.78-1.88-.21-.49-.42-.42-.57-.43h-.49c-.17 0-.45.06-.68.32-.23.25-.89.87-.89 2.12s.91 2.46 1.04 2.63c.13.17 1.79 2.74 4.34 3.84.61.26 1.09.42 1.46.54.61.19 1.16.16 1.6.1.49-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.49-.3Z"/>
       </svg>
@@ -1600,11 +1616,11 @@ img,iframe{max-width:100%;}
       </div>
 
       <div class="hero-cta">
-        <a href="https://wa.me/919368990925?text=Hello%20Siblings%20Gift%20Center%20%26%20Decorations!%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener" class="btn btn-primary">
+        <a href="https://wa.me/919286042790?text=Hello%20Siblings%20Gift%20Center%20%26%20Decorations!%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener" class="btn btn-primary">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
           Order on WhatsApp
         </a>
-        <a href="tel:+919368990925" class="btn btn-ghost">Call to Order</a>
+        <a href="tel:+919286042790" class="btn btn-ghost">Call to Order</a>
       </div>
 
       <div class="hero-stats">
@@ -1639,11 +1655,11 @@ img,iframe{max-width:100%;}
     </div>
     <div>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-      <div><b>+91 93689 90925</b><span>Call or WhatsApp us</span></div>
+      <div><b>+91 92860 42790</b><span>Call or WhatsApp us</span></div>
     </div>
     <div>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
-      <div><b>Order on WhatsApp</b><span>Pick a design, tap Buy Now</span></div>
+      <div><b>Order on WhatsApp</b><span>Pick a design, tap Order Now</span></div>
     </div>
   </div>
 </section>
@@ -1666,7 +1682,7 @@ img,iframe{max-width:100%;}
     <div class="mobile-section-head">
       <div class="mobile-eyebrow">Our collection</div>
       <h2>Choose your design</h2>
-      <p>Birthday, marriage, bouquets, hampers, surprises and more — pick a design, tap Buy Now and confirm on WhatsApp.</p>
+      <p>Birthday, marriage, bouquets, hampers, surprises and more — pick a design, tap Order Now and confirm on WhatsApp.</p>
     </div>
     <div id="productSections"></div>
   </div>
@@ -1750,7 +1766,7 @@ img,iframe{max-width:100%;}
       <span class="eyebrow-script">Reach us</span>
       <h3>Contact Details</h3>
       <div class="hours-row"><span>Business</span><span>Siblings Gift Center</span></div>
-      <div class="hours-row"><span>Phone / WhatsApp</span><span>+91 93689 90925</span></div>
+      <div class="hours-row"><span>Phone / WhatsApp</span><span>+91 92860 42790</span></div>
       <div class="hours-row"><span>Instagram</span><span>@siblings_gift_center</span></div>
       <div class="hours-row"><span>Address</span><span>V Bazar, Kotwali Rd, Puranpur</span></div>
       <div class="hours-row" style="border-bottom:0;"><span>Customisation</span><span>Available</span></div>
@@ -1767,11 +1783,11 @@ img,iframe{max-width:100%;}
       <h2>Visit us, or<br>just order in.</h2>
       <p>Find us at V Bazar on Kotwali Road, Puranpur — or message us and we will plan your celebration together.</p>
       <div class="contact-cards">
-        <a class="contact-card" href="tel:+919368990925">
+        <a class="contact-card" href="tel:+919286042790">
           <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
-          <div><b>+91 93689 90925</b><span>Tap to call</span></div>
+          <div><b>+91 92860 42790</b><span>Tap to call</span></div>
         </a>
-        <a class="contact-card" href="https://wa.me/919368990925" target="_blank" rel="noopener">
+        <a class="contact-card" href="https://wa.me/919286042790" target="_blank" rel="noopener">
           <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></span>
           <div><b>WhatsApp Us</b><span>Fastest way to place an order</span></div>
         </a>
@@ -1819,8 +1835,8 @@ img,iframe{max-width:100%;}
         </div>
         <div>
           <b>Order</b>
-          <a href="tel:+919368990925">Call +91 93689 90925</a>
-          <a href="https://wa.me/919368990925" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="tel:+919286042790">Call +91 92860 42790</a>
+          <a href="https://wa.me/919286042790" target="_blank" rel="noopener">WhatsApp</a>
           <a href="https://www.instagram.com/siblings_gift_center?jplx=ejJ2c3c4eDE1Nzhl" target="_blank" rel="noopener">Instagram</a>
         </div>
       </div>
@@ -1847,7 +1863,7 @@ img,iframe{max-width:100%;}
     <img id="orderImg" src="" alt="">
     <div>
       <b id="orderProdName"></b>
-      <span id="orderProdPrice"></span>
+      <div id="orderProdPrice"></div>
     </div>
   </div>
 
@@ -1863,11 +1879,6 @@ img,iframe{max-width:100%;}
     <label for="orderAddress">Address</label>
     <textarea id="orderAddress" placeholder="House no., street, area, city..." autocomplete="street-address"></textarea>
   </div>
-  <div class="order-field">
-    <label for="orderEvent">Event Type</label>
-    <select id="orderEvent"></select>
-  </div>
-
   <div class="order-error" id="orderError">Please fill in all fields correctly before confirming.</div>
 
   <div class="order-actions">
@@ -1894,10 +1905,15 @@ img,iframe{max-width:100%;}
 
 const BUSINESS = {
   name: "Siblings Gift Center & Decorations",
-  whatsapp: "919368990925"
+  whatsapp: "919286042790"
 };
 const IMAGE_FOLDER = "img/";
 const PRICE_ON_REQUEST = "On Request";
+
+/* Photo link added at the END of the WhatsApp order message.
+   raw.githubusercontent.com opens ONLY the picture (no GitHub page around it).
+   Upload the same photos to the repo's  img  folder. */
+const ORDER_IMAGE_BASE = "https://raw.githubusercontent.com/adarshstatups/Siblings-gift-center/main/img/";
 
 /* Event types shown in the order form dropdown */
 const EVENT_TYPES = [
@@ -1910,39 +1926,39 @@ const EVENT_TYPES = [
 const SECTIONS = [
   { id:"birthday", title:"Birthday", sub:"Balloons, themes and party setups",
     items:[
-    {n:"Balloon Arch Decor",      price:"", img:"6.jpg", ev:"Birthday Decoration", d:"Colourful balloon arch for the entrance."},
-    {n:"Theme Birthday Backdrop", price:"", img:"36.jpg", ev:"Birthday Decoration", d:"Custom theme backdrop with name banner."},
-    {n:"Kids Party Setup",        price:"", img:"3.jpg", ev:"Birthday Decoration", d:"Bright decor, bunting and table styling."},
-    {n:"Cake Table Styling",      price:"", img:"35.jpg", ev:"Birthday Decoration", d:"Cake table with florals and lights."}
+    {n:"Balloon Arch Decor",      price:5200, img:"6.jpg", ev:"Birthday Decoration", d:"Colourful balloon arch for the entrance."},
+    {n:"Theme Birthday Backdrop", price:4500, img:"36.jpg", ev:"Birthday Decoration", d:"Custom theme backdrop with name banner."},
+    {n:"Kids Party Setup",        price:6000, img:"3.jpg", ev:"Birthday Decoration", d:"Bright decor, bunting and table styling."},
+    {n:"Cake Table Styling",      price:4200, img:"35.jpg", ev:"Birthday Decoration", d:"Cake table with florals and lights — with cake."}
   ]},
   { id:"marriage", title:"Marriage", sub:"Haldi, Mehndi and Marriage Home decoration",
     items:[
-    {n:"Haldi Floral Backdrop",   price:"", img:"33.jpg", ev:"Haldi Decoration",         d:"Marigold backdrop for the haldi ceremony."},
-    {n:"House Decoration",        price:"", img:"34.jpg", ev:"Marriage Home Decoration", d:"Beautiful decoration for the home."},
-    {n:"Home Entrance Decor",     price:"", img:"6.jpg", ev:"Marriage Home Decoration", d:"Flower gate and lights for the home."},
-    {n:"Bridal Room Decoration",  price:"", img:"5.jpg", ev:"Marriage Home Decoration", d:"Romantic room with petals and candles."}
+    {n:"Haldi Floral Backdrop",   price:8500, img:"33.jpg", ev:"Haldi Decoration",         d:"Marigold backdrop for the haldi ceremony."},
+    {n:"House Decoration",        price:"Depends on length", img:"34.jpg", ev:"Marriage Home Decoration", d:"Beautiful decoration for the home."},
+    {n:"Home Entrance Decor",     price:5200, img:"6.jpg", ev:"Marriage Home Decoration", d:"Flower gate and lights for the home."},
+    {n:"Bridal Room Decoration",  price:3200, img:"5.jpg", ev:"Marriage Home Decoration", d:"Romantic room with petals and candles."}
   ]},
   { id:"bouquets", title:"Bouquets", sub:"Flower and chocolate bouquets",
     items:[
-    {n:"Red Rose Bouquet",        price:"", img:"4.jpg", ev:"Bouquets", d:"Classic red roses in premium wrap."},
-    {n:"Mixed Flower Bouquet",    price:"", img:"29.jpg", ev:"Bouquets", d:"Cheerful mix of seasonal flowers."},
-    {n:"Chocolate Bouquet",       price:"", img:"23.jpg", ev:"Bouquets", d:"Chocolates arranged as a bouquet."},
-    {n:"Mixed Rose Bouquet",      price:"", img:"25.jpg", ev:"Bouquets", d:"A beautiful mixed rose bouquet."}
+    {n:"Red Rose Bouquet",        price:1200, img:"4.jpg", ev:"Bouquets", d:"Classic red roses in premium wrap."},
+    {n:"Mixed Flower Bouquet",    price:2200, img:"29.jpg", ev:"Bouquets", d:"Cheerful mix of seasonal flowers."},
+    {n:"Chocolate Bouquet",       price:2500, img:"23.jpg", ev:"Bouquets", d:"Chocolates arranged as a bouquet."},
+    {n:"Mixed Rose Bouquet",      price:1600, img:"25.jpg", ev:"Bouquets", d:"A beautiful mixed rose bouquet."}
   ]},
   { id:"hampers", title:"Hampers", sub:"Gift hampers for every occasion",
     items:[
-    {n:"Festive Gift Hamper",     price:"", img:"15.jpg", ev:"Hampers", d:"Assorted festive treats in a basket."},
-    {n:"Chocolate Treat Hamper",  price:"", img:"22.jpg", ev:"Hampers", d:"Premium chocolates in a gift box."},
-    {n:"Gift Hamper",             price:"", img:"21.jpg", ev:"Hampers", d:"A thoughtfully arranged gift hamper."},
-    {n:"Wedding Gift Hamper",     price:"", img:"14.jpg", ev:"Hampers", d:"Luxurious hamper for the couple."}
+    {n:"Festive Gift Hamper",     price:2800, img:"15.jpg", ev:"Hampers", d:"Assorted festive treats in a basket."},
+    {n:"Chocolate Treat Hamper",  price:4800, img:"22.jpg", ev:"Hampers", d:"Premium chocolates in a gift box."},
+    {n:"Gift Hamper",             price:4000, img:"21.jpg", ev:"Hampers", d:"A thoughtfully arranged gift hamper."},
+    {n:"Wedding Gift Hamper",     price:2400, img:"14.jpg", ev:"Hampers", d:"Luxurious hamper for the couple."}
   ]},
   { id:"surprise", title:"Special & Others", sub:"Surprise planning, event planning and customised items",
     items:[
-    {n:"Wedding Bedroom Decor",   price:"", img:"5.jpg", ev:"Surprise Planning",   d:"Beautiful wedding bedroom decoration."},
-    {n:"Dry Fruit Gift",           price:"", img:"13.jpg", ev:"Hampers", d:"Dry fruits arranged as a special gift."},
-    {n:"Wedding Makeup Gift",      price:"", img:"20.jpg", ev:"All Customised Items",d:"A special wedding makeup gift."},
-    {n:"Clothes Gift",             price:"", img:"19.jpg", ev:"All Customised Items",d:"Clothes packed beautifully for gifting."},
-    {n:"Wedding Car Decor",        price:"", img:"38.jpg", ev:"Marriage Home Decoration",d:"Wedding car decoration."}
+    {n:"Wedding Bedroom Decor",   price:3200, img:"5.jpg", ev:"Surprise Planning",   d:"Beautiful wedding bedroom decoration."},
+    {n:"Dry Fruit Gift",           price:3000, img:"13.jpg", ev:"Hampers", d:"Dry fruits arranged as a special gift."},
+    {n:"Wedding Makeup Gift",      price:8000, img:"20.jpg", ev:"All Customised Items",d:"A special wedding makeup gift."},
+    {n:"Clothes Gift",             price:1250, img:"19.jpg", ev:"All Customised Items",d:"Clothes packed beautifully for gifting."},
+    {n:"Wedding Car Decor",        price:8000, img:"38.jpg", ev:"Marriage Home Decoration",d:"Wedding car decoration."}
   ]}
 ];
 
@@ -1963,8 +1979,15 @@ function imgSrc(name){
   try{ p = encodeURI(decodeURI(p)); }catch(e){}
   return p;
 }
-function absUrl(p){
-  try{ return new URL(p, location.href).href; }catch(e){ return p; }
+/* Photo link for the order message (only the image opens) */
+function orderImageLink(name){
+  if(!name) return "";
+  const n = String(name).trim();
+  if(/^https?:\/\//i.test(n)) return n;
+  const file = n.split("/").pop();
+  let f = file;
+  try{ f = encodeURI(decodeURI(file)); }catch(e){}
+  return ORDER_IMAGE_BASE + f;
 }
 function priceText(item){
   const p = item.price;
@@ -1987,7 +2010,7 @@ function showToast(msg){
 /* Any missing photo -> hide broken icon, show soft placeholder */
 document.addEventListener("error", e => {
   const el = e.target;
-  if(el && el.tagName === "IMG"){
+  if(el && el.tagName === "IMG" && !el.hasAttribute("data-keep")){
     el.style.visibility = "hidden";
     if(el.parentElement) el.parentElement.classList.add("img-missing");
   }
@@ -1996,6 +2019,11 @@ document.addEventListener("error", e => {
 /* =========================================================
    PRODUCT SECTIONS
 ========================================================= */
+function priceTag(item){
+  const t = priceText(item);
+  return `<div class="price-tag"><span class="price-label">Price</span><span class="price-amount${t.charAt(0)==="₹" ? "" : " is-text"}">${esc(t)}</span></div>`;
+}
+
 function productCard(item, idx){
   return `
     <article class="mobile-product-card">
@@ -2005,10 +2033,10 @@ function productCard(item, idx){
         <div class="mobile-image-placeholder" style="display:none">${esc(item.n)}<br><small>Add product image</small></div>
       </div>
       <div class="mobile-product-content">
-        <div class="mobile-price">Price: ${esc(priceText(item))}</div>
+        ${priceTag(item)}
         <h3 class="mobile-product-name">${esc(item.n)}</h3>
         ${item.d ? `<p class="mobile-details">${esc(item.d)}</p>` : ""}
-        <button type="button" class="cart-buy-btn order-btn" data-idx="${idx}">Buy Now</button>
+        <button type="button" class="cart-buy-btn order-btn" data-idx="${idx}">Order Now</button>
       </div>
     </article>`;
 }
@@ -2085,7 +2113,7 @@ const GALLERY = [
 ========================================================= */
 const STEPS = [
   {i:"1", t:"Pick a design",       x:"Browse Birthday, Marriage, Bouquets, Hampers and Surprise & Others."},
-  {i:"2", t:"Tap Buy Now",         x:"Choose the design you love and tap Buy Now to open the order form."},
+  {i:"2", t:"Tap Order Now",         x:"Choose the design you love and tap Order Now to open the order form."},
   {i:"3", t:"Fill the form",       x:"Enter your name, phone, address and event type in the quick popup."},
   {i:"4", t:"Confirm on WhatsApp", x:"WhatsApp opens with your order ready — press Send, and the owner will confirm details and payment."}
 ];
@@ -2110,10 +2138,6 @@ const overlay = $("orderOverlay");
 const errorEl = $("orderError");
 let selected  = null;
 
-$("orderEvent").innerHTML =
-  '<option value="">Select event type</option>' +
-  EVENT_TYPES.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join("");
-
 function openOrder(item){
   selected = item;
   const im = $("orderImg");
@@ -2121,8 +2145,7 @@ function openOrder(item){
   im.src = imgSrc(item.img);
   im.alt = item.n;
   $("orderProdName").textContent = item.n;
-  $("orderProdPrice").textContent = "Price: " + priceText(item);
-  $("orderEvent").value = EVENT_TYPES.indexOf(item.ev) > -1 ? item.ev : "";
+  $("orderProdPrice").innerHTML = priceTag(item).replace(">Price<",">Total<");
   errorEl.classList.remove("show");
   overlay.classList.add("open");
   modal.classList.add("open");
@@ -2153,26 +2176,30 @@ document.addEventListener("keydown", e => {
 });
 
 function buildWhatsAppMessage(d){
+  /* *text* = bold in WhatsApp (labels bold, customer details normal) */
   return [
-    "NEW ORDER — " + BUSINESS.name,
+    "*NEW ORDER — " + BUSINESS.name + "*",
     "",
-    "Customer Name: " + d.name,
+    "*Customer Name:* " + d.name,
     "",
-    "Customer Phone: " + d.phone,
+    "*Customer Phone:* " + d.phone,
     "",
-    "Customer Address: " + d.address,
+    "*Customer Address:* " + d.address,
     "",
-    "Event Type: " + d.event,
+    "*Event Type:* " + d.event,
     "",
-    "Selected Category: " + d.category,
+    "*Selected Category:* " + d.category,
     "",
-    "Selected Product: " + d.product,
+    "*Selected Product:* " + d.product,
     "",
-    "Product Price: " + d.price,
+    "*Product Price:* " + d.price,
     "",
-    "Selected Product Image: " + d.image,
+    "*Total Price:* " + d.price,
     "",
-    "Payment mode is discuss by owner."
+    "Payment mode is discuss by owner.",
+    "",
+    "*Product Image:*",
+    d.image
   ].join("\n");
 }
 
@@ -2181,12 +2208,12 @@ $("orderConfirmBtn").addEventListener("click", () => {
   const name    = $("orderName").value.trim();
   const phone   = $("orderPhone").value.trim();
   const address = $("orderAddress").value.trim();
-  const event   = $("orderEvent").value;
+  const event   = selected.ev || selected._section.title;
   const digits  = phone.replace(/\D/g, "");
 
-  if(!name || !address || !event || digits.length < 10){
-    errorEl.textContent = (!name || !address || !event)
-      ? "Please fill in your name, phone, address and event type."
+  if(!name || !address || digits.length < 10){
+    errorEl.textContent = (!name || !address)
+      ? "Please fill in your name, phone number and address."
       : "Please enter a valid phone number (at least 10 digits).";
     errorEl.classList.add("show");
     return;
@@ -2198,7 +2225,7 @@ $("orderConfirmBtn").addEventListener("click", () => {
     category: selected._section.title,
     product:  selected.n,
     price:    priceText(selected),
-    image:    absUrl(imgSrc(selected.img))
+    image:    orderImageLink(selected.img)
   });
   const url = "https://wa.me/" + BUSINESS.whatsapp + "?text=" + encodeURIComponent(msg);
 
